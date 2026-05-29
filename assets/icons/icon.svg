@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title description">
+  <title id="title">Carambola Counter</title>
+  <desc id="description">Icono temporal con mesa de billar, tres bolas y marcador.</desc>
+  <rect width="512" height="512" rx="112" fill="#063a31"/>
+  <rect x="46" y="46" width="420" height="420" rx="86" fill="#6f3f24"/>
+  <rect x="70" y="70" width="372" height="372" rx="68" fill="#0d6b55"/>
+  <circle cx="184" cy="188" r="52" fill="#fff6e3"/>
+  <circle cx="314" cy="188" r="52" fill="#e1bd63"/>
+  <circle cx="250" cy="302" r="52" fill="#b83b3b"/>
+  <path fill="#fff6e3" d="M146 370h220v34H146z"/>
+  <path fill="#e1bd63" d="M196 342h120v24H196z"/>
+</svg>
