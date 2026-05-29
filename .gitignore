@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editor and logs
+.vscode/
+.idea/
+*.log

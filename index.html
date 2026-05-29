@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marcador de Carambola</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="scoreboard-header">
+      <div>
+        <p class="eyebrow">Carambola</p>
+        <h1>Marcador de partida</h1>
+      </div>
+
+      <label class="limit-control" for="score-limit">
+        <span>Meta</span>
+        <input id="score-limit" type="number" min="1" max="999" value="30" inputmode="numeric">
+      </label>
+    </header>
+
+    <section class="match-status" aria-live="polite">
+      <span id="status-text">Meta: 30 carambolas | Partida empatada</span>
+    </section>
+
+    <section class="players-grid" aria-label="Jugadores">
+      <article class="player-card" data-player-card="0">
+        <label class="player-name-label" for="player-1-name">Jugador 1</label>
+        <input id="player-1-name" class="player-name" type="text" value="Jugador 1" maxlength="24">
+        <output class="score" id="player-1-score">0</output>
+
+        <div class="score-actions">
+          <button class="score-button subtract" type="button" data-player="0" data-change="-1">-1</button>
+          <button class="score-button add" type="button" data-player="0" data-change="1">+1</button>
+        </div>
+      </article>
+
+      <article class="player-card" data-player-card="1">
+        <label class="player-name-label" for="player-2-name">Jugador 2</label>
+        <input id="player-2-name" class="player-name" type="text" value="Jugador 2" maxlength="24">
+        <output class="score" id="player-2-score">0</output>
+
+        <div class="score-actions">
+          <button class="score-button subtract" type="button" data-player="1" data-change="-1">-1</button>
+          <button class="score-button add" type="button" data-player="1" data-change="1">+1</button>
+        </div>
+      </article>
+    </section>
+
+    <footer class="footer-actions">
+      <button id="reset-button" class="reset-button" type="button">Reiniciar partida</button>
+    </footer>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
